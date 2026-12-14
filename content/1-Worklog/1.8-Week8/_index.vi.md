@@ -5,55 +5,24 @@ weight: 1
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 8:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Xây dựng hàm xử lý theo sự kiện với AWS Lambda.
+* Tạo REST/HTTP API cho backend serverless bằng Amazon API Gateway.
+* Tách rời và kết nối các thành phần hệ thống tin cậy với Amazon SQS, SNS và Step Functions.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| ---- | --------- | ------------ | --------------- | -------------- |
+| 1 | - Tìm hiểu kiến trúc Serverless & AWS Lambda (Execution Role, Trigger, Cold Start, Layer) <br> - **Thực hành:** Viết hàm Lambda (Python/Node.js) tự chạy khi có file upload lên S3 | 16/11/2026 | 16/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Tìm hiểu Amazon API Gateway (REST API vs HTTP API, CORS, Authorizer) <br> - **Thực hành:** Xây dựng API CRUD serverless kết nối API Gateway + Lambda + DynamoDB | 17/11/2026 | 17/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Tìm hiểu Amazon SQS (Standard vs FIFO, Dead-Letter Queue) & Amazon SNS (Pub/Sub) <br> - **Thực hành:** Triển khai mô hình Fan-out (SNS -> SQS -> Lambda) | 18/11/2026 | 18/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Tìm hiểu AWS Step Functions để điều phối quy trình xử lý <br> - **Thực hành:** Thiết kế state machine nối nhiều hàm Lambda | 19/11/2026 | 19/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu Amazon Cognito cho xác thực người dùng trong ứng dụng serverless <br> - Kiểm thử và debug log hàm Lambda trên CloudWatch | 20/11/2026 | 20/11/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 8:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Xây dựng hoàn chỉnh API CRUD theo kiến trúc Serverless với API Gateway, Lambda và DynamoDB.
+* Áp dụng xử lý bất đồng bộ bằng SQS, SNS và Dead-Letter Queue.
+* Điều phối được chuỗi xử lý nhiều bước bằng AWS Step Functions.

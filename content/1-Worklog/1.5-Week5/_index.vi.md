@@ -5,55 +5,24 @@ weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 5:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Áp dụng nguyên tắc quyền tối thiểu (Least Privilege) với IAM User, Group, Role và JSON Policy.
+* Bảo vệ dữ liệu và thông tin nhạy cảm bằng AWS KMS và AWS Secrets Manager.
+* Theo dõi nhật ký API với AWS CloudTrail và bảo vệ ứng dụng web với AWS WAF.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| ---- | --------- | ------------ | --------------- | -------------- |
+| 1 | - Tìm hiểu sâu về AWS IAM: User, Group, Role, Identity-based vs Resource-based Policy <br> - **Thực hành:** Tạo nhóm IAM và viết JSON policy theo nguyên tắc quyền tối thiểu | 26/10/2026 | 26/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Tìm hiểu IAM Role cho EC2/Lambda & Cross-Account Access <br> - **Thực hành:** Gắn IAM Role cho EC2 để truy cập S3 không cần lưu Access Key | 27/10/2026 | 27/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Tìm hiểu AWS KMS (mã hóa khóa đối xứng/bất đối xứng) & Secrets Manager <br> - **Thực hành:** Mã hóa S3/EBS bằng Customer Managed Key và lưu mật khẩu DB trong Secrets Manager | 28/10/2026 | 28/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Tìm hiểu AWS CloudTrail & AWS Config phục vụ kiểm toán và tuân thủ <br> - **Thực hành:** Bật CloudTrail và tra cứu lịch sử sự kiện API | 29/10/2026 | 29/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu AWS WAF, AWS Shield và Amazon GuardDuty <br> - **Thực hành:** Tạo Web ACL trên AWS WAF để chặn SQL Injection và giới hạn tần suất request vào ALB | 30/10/2026 | 30/10/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 5:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Loại bỏ việc lưu cứng Access Key trên EC2 bằng cách sử dụng IAM Role.
+* Cấu hình mã hóa dữ liệu bằng AWS KMS và quản lý bí mật tự động với Secrets Manager.
+* Thiết lập kiểm toán với CloudTrail và cấu hình rule AWS WAF bảo vệ ứng dụng web.

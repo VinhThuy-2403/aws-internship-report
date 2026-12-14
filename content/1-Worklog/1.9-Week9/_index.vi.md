@@ -5,55 +5,24 @@ weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Đóng gói ứng dụng web bằng Docker và lưu trữ image trên Amazon ECR.
+* Triển khai và mở rộng container không cần quản lý server với Amazon ECS trên AWS Fargate.
+* Tự động hóa quy trình build và deploy với AWS CodeBuild / CodePipeline và GitHub Actions.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| ---- | --------- | ------------ | --------------- | -------------- |
+| 1 | - Tìm hiểu Docker cơ bản (Dockerfile, Image, Container, Multi-stage build) <br> - **Thực hành:** Đóng gói một ứng dụng web mẫu bằng Docker và chạy thử local | 23/11/2026 | 23/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Tìm hiểu Amazon ECR (Elastic Container Registry) <br> - **Thực hành:** Tạo repository trên ECR, đăng nhập qua AWS CLI và push Docker image | 24/11/2026 | 24/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Tìm hiểu Amazon ECS (Cluster, Task Definition, Service) & AWS Fargate <br> - **Thực hành:** Triển khai container lên ECS Fargate phía sau Application Load Balancer | 25/11/2026 | 25/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Tìm hiểu quy trình CI/CD với AWS CodeBuild, CodeDeploy và CodePipeline <br> - **Thực hành:** Thiết lập pipeline tự động build và deploy từ GitHub lên ECR/ECS | 26/11/2026 | 26/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu GitHub Actions cho triển khai web tĩnh và container <br> - Tìm hiểu tổng quan về Amazon EKS (Kubernetes trên AWS) | 27/11/2026 | 27/11/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Đóng gói được Docker image tối ưu và đẩy lên Amazon ECR.
+* Triển khai ứng dụng container lên Amazon ECS Fargate mà không cần quản lý máy chủ EC2.
+* Thiết lập thành công quy trình CI/CD tự động hóa việc build và triển khai.

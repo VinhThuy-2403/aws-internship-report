@@ -5,54 +5,24 @@ weight: 1
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Triển khai và quản trị cơ sở dữ liệu quan hệ với Amazon RDS (Multi-AZ, Read Replica, Backup tự động).
+* Hiểu cách thiết kế dữ liệu NoSQL trên Amazon DynamoDB (Partition Key, Sort Key, GSI/LSI).
+* Tăng tốc độ đọc dữ liệu bằng bộ nhớ đệm Amazon ElastiCache (Redis).
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| ---- | --------- | ------------ | --------------- | -------------- |
+| 1 | - Tìm hiểu Amazon RDS, DB Subnet Group và Parameter Group <br> - **Thực hành:** Khởi tạo RDS MySQL/PostgreSQL trong Private Subnet và kết nối từ EC2 | 02/11/2026 | 02/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Tìm hiểu RDS Multi-AZ (sẵn sàng cao) và Read Replica (mở rộng đọc) & Snapshot <br> - **Thực hành:** Kiểm thử chuyển đổi dự phòng Multi-AZ và tạo Read Replica | 03/11/2026 | 03/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Tìm hiểu kiến trúc Amazon Aurora & Aurora Serverless <br> - Ôn tập phương án di chuyển cơ sở dữ liệu với AWS DMS | 04/11/2026 | 04/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Tìm hiểu Amazon DynamoDB: Table, Item, Partition/Sort Key, RCU/WCU, GSI <br> - **Thực hành:** Tạo bảng DynamoDB và thao tác CRUD qua AWS CLI / SDK | 05/11/2026 | 05/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu Amazon ElastiCache (Redis) cho caching & lưu session <br> - Tổng kết tiêu chí chọn CSDL phù hợp (RDS vs DynamoDB vs ElastiCache) | 06/11/2026 | 06/11/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Triển khai an toàn Amazon RDS trong Private Subnet kèm sao lưu tự động.
+* Phân biệt rõ mục đích của Multi-AZ (chịu lỗi) và Read Replica (tăng tải đọc).
+* Thiết kế và truy vấn bảng NoSQL trên DynamoDB với khóa chính và Global Secondary Index.
