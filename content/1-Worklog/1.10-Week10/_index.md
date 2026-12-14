@@ -15,11 +15,11 @@ pre: " <b> 1.10. </b> "
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Learn AWS AI/ML stack overview: AI Services, Amazon SageMaker, Amazon Bedrock <br> - **Practice:** Test Amazon Rekognition & Textract via AWS Console / SDK | 11/30/2026 | 11/30/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn Amazon Bedrock: Foundation Models (Claude, Titan, Llama), Model Access, Playground <br> - **Practice:** Invoke Bedrock models from AWS Lambda using boto3 | 12/01/2026 | 12/01/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn Retrieval-Augmented Generation (RAG) & Amazon Bedrock Knowledge Bases <br> - **Practice:** Index sample documents in S3 with Bedrock Knowledge Bases | 12/02/2026 | 12/02/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Learn Amazon Bedrock Agents & Guardrails for safe AI responses <br> - Explore Amazon Q Developer for coding productivity | 12/03/2026 | 12/03/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 6 | - Brainstorm and finalize the topic & architecture for the Capstone Workshop project <br> - Draft the project Proposal | 12/04/2026 | 12/04/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Learn AWS AI/ML stack overview: AI Services, Amazon SageMaker, Amazon Bedrock <br> - **Practice:** Test Amazon Rekognition & Textract via AWS Console / SDK | 11/30/2026 | 11/30/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Learn Amazon Bedrock: Foundation Models (Claude, Titan, Llama), Model Access, Playground <br> - **Practice:** Invoke Bedrock models from AWS Lambda using boto3 | 12/01/2026 | 12/01/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Learn Retrieval-Augmented Generation (RAG) & Amazon Bedrock Knowledge Bases <br> - **Practice:** Index sample documents in S3 with Bedrock Knowledge Bases | 12/02/2026 | 12/02/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Learn Amazon Bedrock Agents & Guardrails for safe AI responses <br> - Explore Amazon Q Developer for coding productivity | 12/03/2026 | 12/03/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Brainstorm and finalize the topic & architecture for the Capstone Workshop project <br> - Draft the project Proposal | 12/04/2026 | 12/04/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 10 Achievements:
 

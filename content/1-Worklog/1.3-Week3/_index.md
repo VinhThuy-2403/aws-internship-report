@@ -15,11 +15,11 @@ pre: " <b> 1.3. </b> "
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Learn Amazon EC2 fundamentals: Instance families, AMI, Key Pairs, User Data <br> - **Practice:** Launch an EC2 instance in a Public Subnet and connect via SSH | 10/12/2026 | 10/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn EBS volume types (gp3, io2), Snapshots, and Elastic IP <br> - **Practice:** Attach an extra EBS volume, mount it in Linux, and create an AMI | 10/13/2026 | 10/13/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn AWS Systems Manager (Session Manager) for keyless access to Private EC2 <br> - **Practice:** Connect to an EC2 instance in a Private Subnet without Bastion Host | 10/14/2026 | 10/14/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Learn Elastic Load Balancing (ALB, NLB) & Target Groups <br> - **Practice:** Deploy a sample web app behind an Application Load Balancer | 10/15/2026 | 10/15/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 6 | - Learn Auto Scaling Groups (Launch Templates, Scaling Policies) <br> - **Practice:** Configure ASG with ALB and run stress test to verify scale-out | 10/16/2026 | 10/16/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Learn Amazon EC2 fundamentals: Instance families, AMI, Key Pairs, User Data <br> - **Practice:** Launch an EC2 instance in a Public Subnet and connect via SSH | 10/12/2026 | 10/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Learn EBS volume types (gp3, io2), Snapshots, and Elastic IP <br> - **Practice:** Attach an extra EBS volume, mount it in Linux, and create an AMI | 10/13/2026 | 10/13/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Learn AWS Systems Manager (Session Manager) for keyless access to Private EC2 <br> - **Practice:** Connect to an EC2 instance in a Private Subnet without Bastion Host | 10/14/2026 | 10/14/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Learn Elastic Load Balancing (ALB, NLB) & Target Groups <br> - **Practice:** Deploy a sample web app behind an Application Load Balancer | 10/15/2026 | 10/15/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Learn Auto Scaling Groups (Launch Templates, Scaling Policies) <br> - **Practice:** Configure ASG with ALB and run stress test to verify scale-out | 10/16/2026 | 10/16/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 3 Achievements:
 

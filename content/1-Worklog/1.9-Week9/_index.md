@@ -15,11 +15,11 @@ pre: " <b> 1.9. </b> "
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Learn Docker fundamentals (Dockerfile, Images, Containers, Multi-stage builds) <br> - **Practice:** Containerize a sample web app and test it locally | 11/23/2026 | 11/23/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn Amazon ECR (Elastic Container Registry) <br> - **Practice:** Create an ECR repository, authenticate via AWS CLI, and push Docker image | 11/24/2026 | 11/24/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn Amazon ECS (Clusters, Task Definitions, Services) & AWS Fargate <br> - **Practice:** Deploy the containerized app on ECS Fargate behind an ALB | 11/25/2026 | 11/25/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Learn CI/CD concepts with AWS CodeBuild, CodeDeploy, and CodePipeline <br> - **Practice:** Set up an automated build pipeline from GitHub to ECR/ECS | 11/26/2026 | 11/26/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 6 | - Learn GitHub Actions for static sites & container deployments <br> - Overview of Amazon EKS (Kubernetes on AWS) | 11/27/2026 | 11/27/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Learn Docker fundamentals (Dockerfile, Images, Containers, Multi-stage builds) <br> - **Practice:** Containerize a sample web app and test it locally | 11/23/2026 | 11/23/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Learn Amazon ECR (Elastic Container Registry) <br> - **Practice:** Create an ECR repository, authenticate via AWS CLI, and push Docker image | 11/24/2026 | 11/24/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Learn Amazon ECS (Clusters, Task Definitions, Services) & AWS Fargate <br> - **Practice:** Deploy the containerized app on ECS Fargate behind an ALB | 11/25/2026 | 11/25/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Learn CI/CD concepts with AWS CodeBuild, CodeDeploy, and CodePipeline <br> - **Practice:** Set up an automated build pipeline from GitHub to ECR/ECS | 11/26/2026 | 11/26/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Learn GitHub Actions for static sites & container deployments <br> - Overview of Amazon EKS (Kubernetes on AWS) | 11/27/2026 | 11/27/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 9 Achievements:
 

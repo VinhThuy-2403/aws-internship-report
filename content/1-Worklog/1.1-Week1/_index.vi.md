@@ -13,10 +13,10 @@ pre: " <b> 1.1. </b> "
 * Hiểu tổng quan về AWS Cloud, mô hình trách nhiệm chung và tạo tài khoản AWS Free Tier an toàn.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --- | --- | --- | --- |
-| 5 | - Tham gia định hướng & làm quen với các thành viên FCAJ <br> - Đọc và lưu ý nội quy, quy định thực tập và lộ trình 12 tuần | 01/10/2026 | 01/10/2026 |  |
-| 6 | - Tìm hiểu tổng quan AWS Cloud & các nhóm dịch vụ cốt lõi (Compute, Storage, Networking, Database) <br> - **Thực hành:** <br>&emsp; + Tạo tài khoản AWS Free Tier <br>&emsp; + Bật MFA cho tài khoản Root & cấu hình cảnh báo chi phí (Billing Alarm) | 02/10/2026 | 02/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| ---- | --------- | ------------ | --------------- | -------------- |
+| 1 | - Tham gia định hướng & làm quen với các thành viên FCAJ <br> - Đọc và lưu ý nội quy, quy định thực tập và lộ trình 12 tuần | 01/10/2026 | 01/10/2026 |  |
+| 2 | - Tìm hiểu tổng quan AWS Cloud & các nhóm dịch vụ cốt lõi (Compute, Storage, Networking, Database) <br> - **Thực hành:** <br>&emsp; + Tạo tài khoản AWS Free Tier <br>&emsp; + Bật MFA cho tài khoản Root & cấu hình cảnh báo chi phí (Billing Alarm) | 02/10/2026 | 02/10/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 1:
 

@@ -13,13 +13,13 @@ pre: " <b> 1.9. </b> "
 * Tự động hóa quy trình build và deploy với AWS CodeBuild / CodePipeline và GitHub Actions.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu Docker cơ bản (Dockerfile, Image, Container, Multi-stage build) <br> - **Thực hành:** Đóng gói một ứng dụng web mẫu bằng Docker và chạy thử local | 23/11/2026 | 23/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Tìm hiểu Amazon ECR (Elastic Container Registry) <br> - **Thực hành:** Tạo repository trên ECR, đăng nhập qua AWS CLI và push Docker image | 24/11/2026 | 24/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Tìm hiểu Amazon ECS (Cluster, Task Definition, Service) & AWS Fargate <br> - **Thực hành:** Triển khai container lên ECS Fargate phía sau Application Load Balancer | 25/11/2026 | 25/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Tìm hiểu quy trình CI/CD với AWS CodeBuild, CodeDeploy và CodePipeline <br> - **Thực hành:** Thiết lập pipeline tự động build và deploy từ GitHub lên ECR/ECS | 26/11/2026 | 26/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 6 | - Tìm hiểu GitHub Actions cho triển khai web tĩnh và container <br> - Tìm hiểu tổng quan về Amazon EKS (Kubernetes trên AWS) | 27/11/2026 | 27/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| ---- | --------- | ------------ | --------------- | -------------- |
+| 1 | - Tìm hiểu Docker cơ bản (Dockerfile, Image, Container, Multi-stage build) <br> - **Thực hành:** Đóng gói một ứng dụng web mẫu bằng Docker và chạy thử local | 23/11/2026 | 23/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Tìm hiểu Amazon ECR (Elastic Container Registry) <br> - **Thực hành:** Tạo repository trên ECR, đăng nhập qua AWS CLI và push Docker image | 24/11/2026 | 24/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Tìm hiểu Amazon ECS (Cluster, Task Definition, Service) & AWS Fargate <br> - **Thực hành:** Triển khai container lên ECS Fargate phía sau Application Load Balancer | 25/11/2026 | 25/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Tìm hiểu quy trình CI/CD với AWS CodeBuild, CodeDeploy và CodePipeline <br> - **Thực hành:** Thiết lập pipeline tự động build và deploy từ GitHub lên ECR/ECS | 26/11/2026 | 26/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu GitHub Actions cho triển khai web tĩnh và container <br> - Tìm hiểu tổng quan về Amazon EKS (Kubernetes trên AWS) | 27/11/2026 | 27/11/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 9:
 

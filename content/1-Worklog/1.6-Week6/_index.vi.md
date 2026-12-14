@@ -13,13 +13,13 @@ pre: " <b> 1.6. </b> "
 * Tăng tốc độ đọc dữ liệu bằng bộ nhớ đệm Amazon ElastiCache (Redis).
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu Amazon RDS, DB Subnet Group và Parameter Group <br> - **Thực hành:** Khởi tạo RDS MySQL/PostgreSQL trong Private Subnet và kết nối từ EC2 | 02/11/2026 | 02/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Tìm hiểu RDS Multi-AZ (sẵn sàng cao) và Read Replica (mở rộng đọc) & Snapshot <br> - **Thực hành:** Kiểm thử chuyển đổi dự phòng Multi-AZ và tạo Read Replica | 03/11/2026 | 03/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Tìm hiểu kiến trúc Amazon Aurora & Aurora Serverless <br> - Ôn tập phương án di chuyển cơ sở dữ liệu với AWS DMS | 04/11/2026 | 04/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Tìm hiểu Amazon DynamoDB: Table, Item, Partition/Sort Key, RCU/WCU, GSI <br> - **Thực hành:** Tạo bảng DynamoDB và thao tác CRUD qua AWS CLI / SDK | 05/11/2026 | 05/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 6 | - Tìm hiểu Amazon ElastiCache (Redis) cho caching & lưu session <br> - Tổng kết tiêu chí chọn CSDL phù hợp (RDS vs DynamoDB vs ElastiCache) | 06/11/2026 | 06/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| ---- | --------- | ------------ | --------------- | -------------- |
+| 1 | - Tìm hiểu Amazon RDS, DB Subnet Group và Parameter Group <br> - **Thực hành:** Khởi tạo RDS MySQL/PostgreSQL trong Private Subnet và kết nối từ EC2 | 02/11/2026 | 02/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Tìm hiểu RDS Multi-AZ (sẵn sàng cao) và Read Replica (mở rộng đọc) & Snapshot <br> - **Thực hành:** Kiểm thử chuyển đổi dự phòng Multi-AZ và tạo Read Replica | 03/11/2026 | 03/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Tìm hiểu kiến trúc Amazon Aurora & Aurora Serverless <br> - Ôn tập phương án di chuyển cơ sở dữ liệu với AWS DMS | 04/11/2026 | 04/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Tìm hiểu Amazon DynamoDB: Table, Item, Partition/Sort Key, RCU/WCU, GSI <br> - **Thực hành:** Tạo bảng DynamoDB và thao tác CRUD qua AWS CLI / SDK | 05/11/2026 | 05/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu Amazon ElastiCache (Redis) cho caching & lưu session <br> - Tổng kết tiêu chí chọn CSDL phù hợp (RDS vs DynamoDB vs ElastiCache) | 06/11/2026 | 06/11/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 6:
 

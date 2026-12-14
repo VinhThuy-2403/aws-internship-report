@@ -15,11 +15,11 @@ pre: " <b> 1.4. </b> "
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Learn Amazon S3 fundamentals: Buckets, Objects, Storage Classes, Versioning <br> - **Practice:** Create S3 buckets and manage objects via Console & AWS CLI | 10/19/2026 | 10/19/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn S3 Security (Bucket Policy, Block Public Access, Pre-signed URLs) & Lifecycle Rules <br> - **Practice:** Configure lifecycle transitions to Glacier and generate Pre-signed URLs | 10/20/2026 | 10/20/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn S3 Static Website Hosting & Cross-Region Replication (CRR) <br> - **Practice:** Deploy a static HTML/CSS site on S3 | 10/21/2026 | 10/21/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Learn Amazon CloudFront (CDN, Edge Locations, Origin Access Control - OAC) <br> - **Practice:** Distribute the S3 website securely via CloudFront with OAC | 10/22/2026 | 10/22/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 6 | - Learn Amazon EFS (shared NFS storage across AZs) <br> - **Practice:** Create an EFS file system and mount it simultaneously on two EC2 instances | 10/23/2026 | 10/23/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Learn Amazon S3 fundamentals: Buckets, Objects, Storage Classes, Versioning <br> - **Practice:** Create S3 buckets and manage objects via Console & AWS CLI | 10/19/2026 | 10/19/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Learn S3 Security (Bucket Policy, Block Public Access, Pre-signed URLs) & Lifecycle Rules <br> - **Practice:** Configure lifecycle transitions to Glacier and generate Pre-signed URLs | 10/20/2026 | 10/20/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Learn S3 Static Website Hosting & Cross-Region Replication (CRR) <br> - **Practice:** Deploy a static HTML/CSS site on S3 | 10/21/2026 | 10/21/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Learn Amazon CloudFront (CDN, Edge Locations, Origin Access Control - OAC) <br> - **Practice:** Distribute the S3 website securely via CloudFront with OAC | 10/22/2026 | 10/22/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Learn Amazon EFS (shared NFS storage across AZs) <br> - **Practice:** Create an EFS file system and mount it simultaneously on two EC2 instances | 10/23/2026 | 10/23/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 4 Achievements:
 

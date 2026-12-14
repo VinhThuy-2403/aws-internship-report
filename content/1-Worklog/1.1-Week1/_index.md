@@ -15,8 +15,8 @@ pre: " <b> 1.1. </b> "
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 5 | - Orientation & get acquainted with FCAJ members <br> - Read and take note of internship unit rules, regulations, and 12-week roadmap | 10/01/2026 | 10/01/2026 |  |
-| 6 | - Learn AWS Cloud overview & core service groups (Compute, Storage, Networking, Database) <br> - **Practice:** <br>&emsp; + Create an AWS Free Tier account <br>&emsp; + Enable MFA on Root account & configure Billing Alarm | 10/02/2026 | 10/02/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Orientation & get acquainted with FCAJ members <br> - Read and take note of internship unit rules, regulations, and 12-week roadmap | 10/01/2026 | 10/01/2026 |  |
+| 2 | - Learn AWS Cloud overview & core service groups (Compute, Storage, Networking, Database) <br> - **Practice:** <br>&emsp; + Create an AWS Free Tier account <br>&emsp; + Enable MFA on Root account & configure Billing Alarm | 10/02/2026 | 10/02/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 1 Achievements:
 

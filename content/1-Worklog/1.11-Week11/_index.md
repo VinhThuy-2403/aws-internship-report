@@ -15,11 +15,11 @@ pre: " <b> 1.11. </b> "
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Finalize Proposal architecture diagram & AWS Pricing Calculator estimate <br> - Set up dedicated IAM roles, VPC/subnets, and storage resources for the project | 12/07/2026 | 12/07/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Implement backend services (Lambda / ECS / Database) and API integrations <br> - Configure environment variables and secrets securely | 12/08/2026 | 12/08/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Deploy frontend / client interface and connect to backend endpoints <br> - Set up CloudWatch logging and monitoring for the project | 12/09/2026 | 12/09/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Run end-to-end integration tests and fix bugs <br> - Capture screenshots and architecture diagrams for Workshop documentation | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 6 | - Write step-by-step Workshop guide (Prerequisites, Setup, Testing, Clean up) <br> - Review project progress with mentors | 12/11/2026 | 12/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Finalize Proposal architecture diagram & AWS Pricing Calculator estimate <br> - Set up dedicated IAM roles, VPC/subnets, and storage resources for the project | 12/07/2026 | 12/07/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Implement backend services (Lambda / ECS / Database) and API integrations <br> - Configure environment variables and secrets securely | 12/08/2026 | 12/08/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Deploy frontend / client interface and connect to backend endpoints <br> - Set up CloudWatch logging and monitoring for the project | 12/09/2026 | 12/09/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Run end-to-end integration tests and fix bugs <br> - Capture screenshots and architecture diagrams for Workshop documentation | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Write step-by-step Workshop guide (Prerequisites, Setup, Testing, Clean up) <br> - Review project progress with mentors | 12/11/2026 | 12/11/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 11 Achievements:
 
