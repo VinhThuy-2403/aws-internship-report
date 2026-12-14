@@ -18,8 +18,8 @@ pre: " <b> 1.12. </b> "
 | 1 | - Rà soát hệ thống theo AWS Well-Architected Framework (Bảo mật, Độ tin cậy, Tối ưu chi phí) <br> - Tinh chỉnh nội dung Workshop theo góp ý của mentor | 14/12/2026 | 14/12/2026 | <https://cloudjourney.awsfcaj.com/> |
 | 2 | - Kiểm tra lại quy trình dọn dẹp tài nguyên và đối chiếu AWS Billing Dashboard <br> - Hoàn thiện mục Các bài blog và Sự kiện đã tham gia | 15/12/2026 | 15/12/2026 | <https://cloudjourney.awsfcaj.com/> |
 | 3 | - Hoàn thành mục Tự đánh giá và Chia sẻ, đóng góp ý kiến <br> - Rà soát chính tả, liên kết và hình ảnh trên cả hai phiên bản Anh - Việt | 16/12/2026 | 16/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Chuẩn bị slide thuyết trình và chạy thử demo <br> - Kiểm tra lại trang GitHub Pages live và toàn bộ đường dẫn | 17/12/2026 | 17/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Thuyết trình báo cáo tổng kết & demo trước các mentor FCAJ <br> - Hoàn tất chương trình thực tập và lưu trữ phiên bản báo cáo cuối cùng | 18/12/2026 | 18/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Rà soát định dạng, tính đồng bộ song ngữ, hình ảnh và liên kết trên toàn bộ trang Hugo <br> - Kiểm tra quá trình deploy trên GitHub Pages và đường dẫn live | 17/12/2026 | 17/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Kiểm tra tổng thể 7 mục báo cáo lần cuối trên trang web live <br> - Nộp link báo cáo thực tập online và hoàn tất chương trình | 18/12/2026 | 18/12/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 12:
 

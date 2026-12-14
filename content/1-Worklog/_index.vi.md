@@ -30,4 +30,4 @@ Nhật ký công việc ghi lại quá trình thực tập 12 tuần tại chư�
 
 **Tuần 11:** [Triển khai Dự án cuối kỳ & Xây dựng Workshop](1.11-week11/)
 
-**Tuần 12:** [Đánh giá Well-Architected, Hoàn thiện Báo cáo & Tổng kết](1.12-week12/)
+**Tuần 12:** [Đánh giá Well-Architected, Hoàn thiện Báo cáo & Nộp báo cáo Online](1.12-week12/)

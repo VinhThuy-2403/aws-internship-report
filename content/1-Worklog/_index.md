@@ -30,4 +30,4 @@ This worklog documents my 12-week internship journey at **First Cloud AI Journey
 
 **Week 11:** [Capstone Project & Workshop Implementation](1.11-week11/)
 
-**Week 12:** [Well-Architected Review, Report Completion & Final Presentation](1.12-week12/)
+**Week 12:** [Well-Architected Review, Report Completion & Online Submission](1.12-week12/)

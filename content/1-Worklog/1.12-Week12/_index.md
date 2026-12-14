@@ -18,8 +18,8 @@ pre: " <b> 1.12. </b> "
 | 1 | - Conduct AWS Well-Architected Review (Security, Reliability, Cost Optimization) <br> - Refine Workshop steps based on mentor feedback | 12/14/2026 | 12/14/2026 | <https://cloudjourney.awsfcaj.com/> |
 | 2 | - Test resource cleanup scripts/steps and verify AWS Billing Dashboard <br> - Finalize Blogs Posted & Events Participated sections | 12/15/2026 | 12/15/2026 | <https://cloudjourney.awsfcaj.com/> |
 | 3 | - Complete Self-evaluation and Sharing & Feedback sections <br> - Proofread all bilingual (English & Vietnamese) pages on the Hugo site | 12/16/2026 | 12/16/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Prepare presentation slides and live demo rehearsal <br> - Verify GitHub Pages deployment and all navigation links | 12/17/2026 | 12/17/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Present final internship report & demo to FCAJ mentors <br> - Wrap up internship program and archive final repository | 12/18/2026 | 12/18/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Finalize formatting, bilingual consistency, and image/link checks across the Hugo site <br> - Verify GitHub Pages deployment and live URL | 12/17/2026 | 12/17/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Perform final review of all 7 report sections on the live site <br> - Submit the online internship report link and wrap up the program | 12/18/2026 | 12/18/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 12 Achievements:
 
