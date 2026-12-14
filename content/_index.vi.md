@@ -7,13 +7,13 @@ chapter: false
 
 # Báo cáo thực tập
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** Lê Vĩnh Thủy
+&emsp; **Họ và tên:** Lê Vĩnh Thụy
 
 &emsp; **Số điện thoại:** 0707396587
 
 &emsp; **Email:** [23110337@student.hcmute.edu.vn](mailto:23110337@student.hcmute.edu.vn)
 
-&emsp; **Trường:** Đại học Sư phạm Kỹ thuật TP.HCM
+&emsp; **Trường:** Đại học Công nghệ Kỹ thuật TP.HCM
 
 &emsp; **Ngành:** Công nghệ thông tin
 
