@@ -5,55 +5,24 @@ weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 3:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Khởi tạo, kết nối và quản lý máy ảo EC2 bằng SSH và AWS Systems Manager Session Manager.
+* Hiểu các loại ổ đĩa EBS, Snapshot, AMI và Elastic IP.
+* Xây dựng kiến trúc sẵn sàng cao (High Availability) với Application Load Balancer (ALB) và Auto Scaling Group (ASG).
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu Amazon EC2 cơ bản: Instance types, AMI, Key Pair, User Data <br> - **Thực hành:** Tạo EC2 instance trong Public Subnet và kết nối SSH | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Tìm hiểu các loại EBS volume (gp3, io2), Snapshot và Elastic IP <br> - **Thực hành:** Gắn thêm ổ EBS, mount trên Linux và tạo AMI | 13/10/2026 | 13/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Tìm hiểu AWS Systems Manager (Session Manager) để truy cập EC2 trong Private Subnet không cần SSH key <br> - **Thực hành:** Kết nối vào Private EC2 qua Session Manager | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu Elastic Load Balancing (ALB, NLB) & Target Group <br> - **Thực hành:** Triển khai ứng dụng web mẫu phía sau Application Load Balancer | 15/10/2026 | 15/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 6 | - Tìm hiểu Auto Scaling Group (Launch Template, Scaling Policy) <br> - **Thực hành:** Cấu hình ASG kết hợp ALB và kiểm thử tải (stress test) để xem tự động mở rộng | 16/10/2026 | 16/10/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 3:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Khởi tạo và quản lý thành thạo EC2, ổ đĩa EBS, Snapshot và tạo AMI tùy chỉnh.
+* Truy cập an toàn vào EC2 trong Private Subnet không cần mở port 22 nhờ SSM Session Manager.
+* Triển khai thành công tầng web chịu lỗi cao kết hợp Application Load Balancer và Auto Scaling Group.

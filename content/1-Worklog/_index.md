@@ -6,34 +6,28 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+This worklog documents my 12-week internship journey at **First Cloud AI Journey (FCAJ)** from **10/01/2026 to 12/20/2026** (working Monday to Friday). Each week combines foundational AWS theory, hands-on labs from [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/), and practical project implementation.
 
-**On this page**, you will need to introduce your worklog. **How** did you complete it? How many weeks did you take to complete the program? **What** did you do in those weeks?
+**Week 1:** [Getting familiar with FCAJ, AWS Cloud overview, and setting up AWS Free Tier account](1.1-week1/)
 
-Typically, and as a standard, a worklog is carried out over about 3 months (throughout the internship period) with weekly contents as follows:
+**Week 2:** [AWS Networking fundamentals with VPC, Subnets, Routing, and Security](1.2-week2/)
 
-**Week 1:** [Getting familiar with AWS and basic AWS services](1.1-week1/)
+**Week 3:** [Compute with Amazon EC2, EBS, Elastic Load Balancing, and Auto Scaling](1.3-week3/)
 
-**Week 2:** [Doing task A...](1.2-week2/)
+**Week 4:** [Storage & Content Delivery with Amazon S3, EFS, and CloudFront](1.4-week4/)
 
-**Week 3:** [Doing task B...](1.3-week3/)
+**Week 5:** [Identity, Access Management & Cloud Security (IAM, KMS, WAF, CloudTrail)](1.5-week5/)
 
-**Week 4:** [Doing task C...](1.4-week4/)
+**Week 6:** [Managed Databases on AWS (RDS, Aurora, DynamoDB, ElastiCache)](1.6-week6/)
 
-**Week 5:** [Doing task D...](1.5-week5/)
+**Week 7:** [Monitoring, Logging & Infrastructure as Code (CloudWatch, EventBridge, CloudFormation)](1.7-week7/)
 
-**Week 6:** [Doing task E...](1.6-week6/)
+**Week 8:** [Serverless Architecture & Application Integration (Lambda, API Gateway, SQS, SNS)](1.8-week8/)
 
-**Week 7:** [Doing task G...](1.7-week7/)
+**Week 9:** [Containers & CI/CD Pipelines (Docker, ECR, ECS Fargate, CodePipeline)](1.9-week9/)
 
-**Week 8:** [Doing task H...](1.8-week8/)
+**Week 10:** [Generative AI & Machine Learning Services on AWS (Bedrock, SageMaker, AI Services)](1.10-week10/)
 
-**Week 9:** [Doing task I...](1.9-week9/)
+**Week 11:** [Capstone Project & Workshop Implementation](1.11-week11/)
 
-**Week 10:** [Doing task L...](1.10-week10/)
-
-**Week 11:** [Doing task M...](1.11-week11/)
-
-**Week 12:** [Doing task N...](1.12-week12/)
+**Week 12:** [Well-Architected Review, Report Completion & Final Presentation](1.12-week12/)
