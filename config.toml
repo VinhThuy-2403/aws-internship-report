@@ -20,6 +20,8 @@ home = [ "HTML", "RSS", "JSON"]
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false
+  # Ẩn nút "Home" màu tím trong menu (logo AWS đã dẫn về trang chủ)
+  disableLandingPageButton = true
   
 [Languages]
 [Languages.en]
