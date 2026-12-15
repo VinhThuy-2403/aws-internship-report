@@ -35,12 +35,23 @@ Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là
 
 
 
-### [Event 2](4.2-Event2/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
+### [Event 2](4.2-event2/)
+&emsp;**Tên sự kiện:** AWS re:Invent Watch and Build Party
 
-&emsp;**Thời gian:** 09:00 ngày 13/08/2025
+&emsp;**Thời gian:** 09:00 – 12:00 ngày 05/12/2026
 
 &emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 
-&emsp;**Vai trò trong sự kiện:** Người tham dự 
+&emsp;**Vai trò trong sự kiện:** Người tham dự / Thành viên nhóm thi
+
+---
+
+### [Event 3](4.3-event3/)
+&emsp;**Tên sự kiện:** FCAJ x FPTU: Cloud Mastery
+
+&emsp;**Thời gian:** 09:00 – 12:00 ngày 12/12/2026
+
+&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+
+&emsp;**Vai trò trong sự kiện:** Người tham dự
 
