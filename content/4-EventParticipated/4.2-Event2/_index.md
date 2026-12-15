@@ -1,126 +1,65 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-12-05
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Event Summary: "AWS re:Invent Watch and Build Party 2026"
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+### 1. General Information
 
-### Event Objectives
+* **Event Name:** AWS re:Invent Watch and Build Party
+* **Organizers:** AWS Study Group (Ho Chi Minh City)
+* **Format:** Offline (in-person team mini-hackathon with live demos, QR-based submission, and lucky draw)
+* **Date & Time:** December 5, 2026 | 09:00 – 12:00
+* **Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
+* **Role:** Attendee / Team Participant
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+---
 
-### Speakers
+### 2. Event Objectives
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+* Introduce **Kiro** (and Kiro CLI) alongside key updates from AWS re:Invent so attendees could apply them immediately during the session.
+* Spread the **AI-DLC** (AI-Driven Development Lifecycle) mindset to shorten product development time compared to traditional workflows.
+* Run a hands-on mini hackathon under constrained resources (**50 free credits** upon signing in with Google) to practice model selection and cost optimization while building a working full-stack app (frontend, backend, simple API deployed on AWS Free Tier).
+* Encourage team collaboration (at least 2 members per team) to ship real artifacts on **GitHub** and share architecture/results on **LinkedIn** or **AWS Builder Center**.
 
-### Key Highlights
+---
 
-#### Identifying the drawbacks of legacy application architecture
+### 3. Speakers
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+* **Mr. Tinh** – AWS Community Builder *(Speaker & Demo Presenter for Kiro, Kiro CLI, and AI-DLC)*
 
-#### Transitioning to modern application architecture – Microservices
+---
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+### 4. Key Highlights
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Part 1: Sharing & Demo on Kiro, Kiro CLI, and AI-DLC (Speaker: Mr. Tinh)
+* **From Traditional SDLC to AI-DLC:** Reviewed traditional SDLC phases (planning, requirements, design, implementation, testing, deployment, maintenance) that typically take large teams months or years. AWS's **AI-DLC** model operates in an iterative human-in-the-loop cycle: AI proposes a plan or task, and humans review, approve, or give feedback before AI refines and executes.
+* **Kiro & Kiro CLI Overview:** Kiro integrates multiple AI models (Claude, ChatGPT, and Amazon's own models) and supports remote access—allowing users to keep a workstation running 24/7 at home and connect via phone through Kiro CLI to assign tasks anytime.
+* **Harness Mechanism & Flexible Tool Switching:** Explained **Harness** as the tooling and environment layer orchestrating the AI model effectively. Kiro's Harness lets users switch between tools or accounts (e.g., moving to Claude Code or local models via OpenCode after exhausting 50 credits) without losing the active session or re-prompting from scratch, and even set up MCP integrations (such as Figma) directly from chat.
+* **Kirobot (PDA) & Context / Memory Management:** Long single sessions risk overflowing the context window (auto-compacting around 70% and losing nuances or burning tokens). **Kirobot** acts as a Personal Digital Assistant / Project Manager, spawning independent sub-sessions in parallel for research, cloning repos, or drafting posts without polluting the main context. It also tracks **Memory (Lessons Learned / Experience)** with confidence scores (50%–100%) across projects.
 
-#### Domain-Driven Design (DDD)
+#### Part 2: Mini Hackathon – Hands-on "Build" with 50 Credits
+* **Setup & Preparation:** Teams scanned three QR codes for: (1) a GitHub preparation repo containing Markdown guides, skills (e.g., architecture diagramming), and workflows for Kiro; (2) hackathon rules; and (3) the submission form, while learning workspace selection and execution modes (Normal, Read-only, YOLO).
+* **Resource-Constrained Challenge:** Teams had to build and deploy a full-stack application (frontend, backend, simple API on an AWS Free Tier account) within **50 credits**, simulating real-world budget constraints.
+* **Live Demo:** Demonstrated how even a non-technical user can delegate reading the prompt, cloning the repo, scaffolding the app, and drafting a LinkedIn post to Kirobot running parallel sub-sessions.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+#### Part 3: Submission, Evaluation & Lucky Draw
+* **Required Artifacts:** Each team submitted a single form with their **GitHub repository link** (frontend, backend, and IaC/deployment code) and a **LinkedIn / AWS Builder Center post** featuring a team selfie or architecture diagram with the event hashtag `AWS reinvent 2026 watch and build party Hồ Chí Minh City`.
+* **Wrap-up & Prizes:** The event recorded **51 submissions** before closing the lucky draw list. Organizers ran a duck-race minigame to award prizes (water bottles, t-shirts, caps, tote bags) for winning team members, with technical judging results announced via email afterward.
 
-#### Event-Driven Architecture
+---
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+### 5. Key Takeaways & Practical Applications
 
-#### Compute Evolution
+1. **Apply the AI-DLC (Human-in-the-loop) Workflow:** Instead of one-off Q&A or blind automation, let AI propose plans while humans review and approve each milestone to accelerate AWS project delivery safely.
+2. **Optimize Context Windows & AI Costs:** Splitting independent tasks (research, coding, documentation) into separate sub-sessions—like Kirobot—prevents context overflow, reduces token waste, and stretches limited credit budgets.
+3. **Leverage Harness & MCP for Tool Flexibility:** Combining external tools (such as Figma via MCP) with seamless model/environment switching helps cross-functional teams turn ideas into working AWS prototypes much faster.
+4. **Standardize Project Packaging & Community Sharing:** Every AWS hands-on project should be packaged cleanly on GitHub (frontend, backend, infrastructure) alongside an architecture diagram and a public write-up on LinkedIn or AWS Builder Center.
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+#### Event Photos
 
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+![Check-in at AWS re:Invent Watch and Build Party](/images/4-EventParticipated/event2-checkin.jpg)
